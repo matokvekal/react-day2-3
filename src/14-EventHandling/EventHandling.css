@@ -1,0 +1,23 @@
+.EventHandling ul {
+  padding-left: 18px;
+}
+
+.EventHandling li {
+  margin: 4px 0;
+}
+
+.EventHandling form {
+  display: flex;
+  gap: 8px;
+}
+
+.EventHandling__log {
+  display: block;
+  margin-top: 10px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: #e0e7ff;
+  color: #1e3a8a;
+  font-weight: 600;
+  font-size: 12px;
+}
